@@ -22,3 +22,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\Build.ps1 -Test
 - 应用在本机处理短信预览和通知。Windows 的通知权限覆盖所有应用，CodeHelper 仅读取手机连接来源的新通知正文。
 - 剪贴板内容会被验证码替换。CodeHelper 会请求排除 Windows 剪贴板历史和云同步，正常运行时约 180 秒后尝试清除。第三方剪贴板工具仍可能保存内容。
 - 系统提醒只显示复制状态。锁屏时暂停自动复制。手机连接更新可能改变消息预览格式。
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)。
